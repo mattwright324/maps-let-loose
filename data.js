@@ -14,6 +14,13 @@ const POINT_COORDS = {
         [[[176, 1180, 218, 210]], [[465, 1105, 215, 201]], [[828, 1088, 250, 215]], [[1163, 1312, 233, 209]], [[1500, 1186, 290, 216]]],
         [null, null, null, null, null]
     ],
+    Balaton: [
+        [null, [[502, 182, 139, 181]], [[881, 167, 178, 200]], [[1295, 182, 146, 161]], null],
+        [null, [[554, 446, 189, 200]], [[890, 465, 151, 162]], [[1272, 441, 211, 200]], null],
+        [null, [[587, 839, 127, 162]], [[881, 820, 158, 200]], [[1293, 830, 140, 181]], null],
+        [null, [[614, 1195, 165, 142]], [[892, 1185, 175, 181]], [[1284, 1214, 120, 161]], null],
+        [null, [[529, 1507, 139, 180]], [[876, 1531, 139, 180]], [[1199, 1507, 327, 200]], null],
+    ],
     Driel: [
         [null, [[462, 46, 294, 245]], [[856, 63, 263, 215]], [[1212, 74, 276, 246]], null],
         [null, [[453, 476, 240, 257]], [[852, 429, 271, 241]], [[1192, 403, 251, 230]], null],
@@ -2445,6 +2452,322 @@ const DEFAULT_ELEMENTS = {
                     type: "repair-station",
                     left: 1517.232975751724,
                     top: 1794.1458330053697,
+                }
+            ]
+        }
+    },
+    Balaton: {
+        offensive_garrisons: {
+            a: [
+                {
+                    left: 574.9,
+                    top: 1403.4,
+                },
+                {
+                    left: 1014.8,
+                    top: 1400.7,
+                },
+                {
+                    left: 1226.5,
+                    top: 1386.5,
+                }
+            ],
+            b: [
+                {
+                    left: 722.3,
+                    top: 513,
+                },
+                {
+                    left: 952,
+                    top: 571.7,
+                },
+                {
+                    left: 1370,
+                    top: 523.1,
+                }
+            ]
+        },
+        artillery: {
+            a: [
+                {
+                    angle: -90,
+                    left: 535.9,
+                    top: 37.2,
+                },
+                {
+                    angle: -90,
+                    left: 541.3,
+                    top: 35.2,
+                },
+                {
+                    angle: -90,
+                    left: 546.3,
+                    top: 35.7,
+                },
+                {
+                    angle: -90,
+                    left: 936.7,
+                    top: 10.7,
+                },
+                {
+                    angle: -92.8,
+                    left: 947,
+                    top: 9,
+                },
+                {
+                    angle: -92.8,
+                    left: 954.4,
+                    top: 6.9,
+                },
+                {
+                    angle: -90,
+                    left: 1340.4,
+                    top: 23.8,
+                },
+                {
+                    angle: -90,
+                    left: 1349,
+                    top: 24.2,
+                },
+                {
+                    angle: -101.2,
+                    left: 1358.6,
+                    top: 23,
+                }
+            ],
+            b: [
+                {
+                    angle: 90,
+                    left: 547.2,
+                    top: 1916.3,
+                },
+                {
+                    angle: 90,
+                    left: 554.4,
+                    top: 1916.3,
+                },
+                {
+                    angle: 90,
+                    left: 563,
+                    top: 1915.8,
+                },
+                {
+                    angle: 90,
+                    left: 996.9,
+                    top: 1913.9,
+                },
+                {
+                    angle: 90,
+                    left: 1006.2,
+                    top: 1917,
+                },
+                {
+                    angle: 90,
+                    left: 1015.7,
+                    top: 1914.6,
+                },
+                {
+                    angle: 90,
+                    left: 1299.4,
+                    top: 1913,
+                },
+                {
+                    angle: 90,
+                    left: 1306.6,
+                    top: 1913,
+                },
+                {
+                    angle: 90,
+                    left: 1315.2,
+                    top: 1913,
+                }
+            ]
+        },
+        tank: {
+            a: [
+                {
+                    type: 'tank',
+                    modifier: 'light',
+                    angle: 137.8,
+                    left: 565.3,
+                    top: 28,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'med',
+                    angle: 157.5,
+                    left: 978.1,
+                    top: 17.8,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'recon',
+                    angle: -95.6,
+                    left: 1348,
+                    top: 42.8,
+                }
+            ],
+            b: [
+                {
+                    type: 'tank',
+                    modifier: 'light',
+                    angle: 95,
+                    left: 605.7,
+                    top: 1861.9,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'med',
+                    angle: 0,
+                    left: 1003.7,
+                    top: 1891.7,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'recon',
+                    angle: 96.7,
+                    left: 1313.3,
+                    top: 1890.8,
+                }
+            ]
+        },
+        truck: {
+            a: [
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: 157.5,
+                    left: 577.5,
+                    top: 13.6,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: -126.6,
+                    left: 969.4,
+                    top: 41.1,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'supply',
+                    angle: 157.5,
+                    left: 972.6,
+                    top: 18.5,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: 149.1,
+                    left: 1374.2,
+                    top: 28,
+                }
+            ],
+            b: [
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: 90,
+                    left: 599.7,
+                    top: 1872,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: 0,
+                    left: 1010.9,
+                    top: 1891.7,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'supply',
+                    angle: 0,
+                    left: 1016.6,
+                    top: 1891.7,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: -109.2,
+                    left: 1349,
+                    top: 1890.7,
+                }
+            ]
+        },
+        command_spawn: {
+            a: [
+                {
+                    type: 'command_spawn',
+                    angle: 160.3,
+                    left: 596.7,
+                    top: 14.8,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: 171.6,
+                    left: 941.6,
+                    top: 33.1,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: 160.3,
+                    left: 1380.9,
+                    top: 23.4,
+                }
+            ],
+            b: [
+                {
+                    type: 'command_spawn',
+                    angle: 30,
+                    left: 609.3,
+                    top: 1901.5,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: -55,
+                    left: 1042.6,
+                    top: 1894,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: -30,
+                    left: 1344.2,
+                    top: 1911.2,
+                }
+            ]
+        },
+        repair_stations: {
+            a: [
+                {
+                    type: 'repair-station',
+                    left: 610.5,
+                    top: 27.4,
+                },
+                {
+                    type: 'repair-station',
+                    left: 936,
+                    top: 28.8,
+                },
+                {
+                    type: 'repair-station',
+                    left: 1389.1,
+                    top: 28.8,
+                }
+            ],
+            b: [
+                {
+                    type: 'repair-station',
+                    left: 604.6,
+                    top: 1887.7,
+                },
+                {
+                    type: 'repair-station',
+                    left: 1021.8,
+                    top: 1900.1,
+                },
+                {
+                    type: 'repair-station',
+                    left: 1353.4,
+                    top: 1905.8,
                 }
             ]
         }
