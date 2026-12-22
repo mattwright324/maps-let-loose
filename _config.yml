@@ -1,6 +1,4 @@
-encoding    : UTF-8
-exclude     : [.idea]
-github      : https://github.com/mattwright324/
-
-# make available on local network to test on other devices
-host        : 0.0.0.0
+host: 0.0.0.0
+encoding: UTF-8
+exclude: [ .idea, Gemfile, Gemfile.lock, README.md, BUILD.md, LICENSE ]
+github: https://github.com/mattwright324/
