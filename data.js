@@ -1952,24 +1952,274 @@ const DEFAULT_ELEMENTS = {
             }],
         },
         artillery: {
-            a: [],
-            b: []
+            a: [
+                {
+                    angle: -81.6,
+                    left: 456.6,
+                    top: 66.1,
+                },
+                {
+                    angle: -84.4,
+                    left: 465.1,
+                    top: 66.8,
+                },
+                {
+                    angle: -75.9,
+                    left: 471.5,
+                    top: 67.4,
+                },
+                {
+                    angle: -64.4,
+                    left: 1019,
+                    top: 79.1,
+                },
+                {
+                    angle: -90,
+                    left: 1032.1,
+                    top: 90.9,
+                },
+                {
+                    angle: -112.5,
+                    left: 1048.6,
+                    top: 83.5,
+                },
+                {
+                    angle: -75.9,
+                    left: 1385.6,
+                    top: 91.4,
+                },
+                {
+                    angle: -75.9,
+                    left: 1390.8,
+                    top: 95.2,
+                },
+                {
+                    angle: -59,
+                    left: 1395.3,
+                    top: 95.2,
+                }
+            ],
+            b: [
+                {
+                    angle: 90,
+                    left: 477.5,
+                    top: 1888.8,
+                },
+                {
+                    angle: 90,
+                    left: 491.1,
+                    top: 1895.9,
+                },
+                {
+                    angle: 90,
+                    left: 498.6,
+                    top: 1879.7,
+                },
+                {
+                    angle: 90,
+                    left: 883,
+                    top: 1847.2,
+                },
+                {
+                    angle: 90,
+                    left: 898.6,
+                    top: 1856,
+                },
+                {
+                    angle: 90,
+                    left: 913.9,
+                    top: 1849.6,
+                },
+                {
+                    angle: 90,
+                    left: 1481.6,
+                    top: 1898.4,
+                },
+                {
+                    angle: 90,
+                    left: 1497.1,
+                    top: 1907.2,
+                },
+                {
+                    angle: 90,
+                    left: 1512.4,
+                    top: 1899.8,
+                }
+            ]
         },
         tank: {
-            a: [],
-            b: []
+            a: [
+                {
+                    type: 'tank',
+                    modifier: 'light',
+                    angle: 151.9,
+                    left: 483,
+                    top: 41.8,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'med',
+                    angle: 151.9,
+                    left: 933.4,
+                    top: 21.9,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'recon',
+                    angle: -118.1,
+                    left: 1382.1,
+                    top: 86,
+                }
+            ],
+            b: [
+                {
+                    type: 'tank',
+                    modifier: 'light',
+                    angle: 86,
+                    left: 425,
+                    top: 1883.3,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'med',
+                    angle: 0,
+                    left: 950.3,
+                    top: 1874.3,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'recon',
+                    angle: 22.5,
+                    left: 1398.7,
+                    top: 1878.5,
+                }
+            ]
         },
         truck: {
-            a: [],
-            b: []
+            a: [
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: 166.1,
+                    left: 535.8,
+                    top: 71.2,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: -180,
+                    left: 1407.3,
+                    top: 125.9,
+                }
+            ],
+            b: [
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: -0.1,
+                    left: 467.9,
+                    top: 1853.9,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: 0,
+                    left: 937.2,
+                    top: 1870.5,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'supply',
+                    angle: 0,
+                    left: 947,
+                    top: 1889.9,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: 11.2,
+                    left: 1409.4,
+                    top: 1878.7,
+                }
+            ]
         },
         command_spawn: {
-            a: [],
-            b: []
+            a: [
+                {
+                    type: 'command_spawn',
+                    angle: 146.2,
+                    left: 508.4,
+                    top: 79,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: -180,
+                    left: 945.8,
+                    top: 42.4,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: -161.9,
+                    left: 1406.3,
+                    top: 99.5,
+                }
+            ],
+            b: [
+                {
+                    type: 'command_spawn',
+                    angle: 88.7,
+                    left: 426.4,
+                    top: 1877.6,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: 0,
+                    left: 959.3,
+                    top: 1867.2,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: 0,
+                    left: 1418.6,
+                    top: 1892.6,
+                }
+            ]
         },
         repair_stations: {
-            a: [],
-            b: []
+            a: [
+                {
+                    type: 'repair-station',
+                    left: 525.3,
+                    top: 85.7,
+                },
+                {
+                    type: 'repair-station',
+                    left: 989.2,
+                    top: 42.6,
+                },
+                {
+                    type: 'repair-station',
+                    left: 1368.7,
+                    top: 70.7,
+                }
+            ],
+            b: [
+                {
+                    type: 'repair-station',
+                    left: 459.2,
+                    top: 1842.8,
+                },
+                {
+                    type: 'repair-station',
+                    left: 917.2,
+                    top: 1858.6,
+                },
+                {
+                    type: 'repair-station',
+                    left: 1414.2,
+                    top: 1884.9,
+                }
+            ]
         }
     },
     Kharkov: {
@@ -4491,32 +4741,246 @@ const DEFAULT_ELEMENTS = {
         },
         artillery: {
             a: [
+                {
+                    angle: -180,
+                    left: 13.3,
+                    top: 569.2,
+                },
+                {
+                    angle: -180,
+                    left: 11.5,
+                    top: 934.1,
+                },
+                {
+                    angle: -180,
+                    left: 11.5,
+                    top: 954.5,
+                },
+                {
+                    angle: -180,
+                    left: 11.5,
+                    top: 974.4,
+                },
+                {
+                    angle: -163.5,
+                    left: 12.5,
+                    top: 1247.1,
+                }
             ],
             b: [
+                {
+                    angle: 5,
+                    left: 1875.6,
+                    top: 502.3,
+                },
+                {
+                    angle: 0,
+                    left: 1903.7,
+                    top: 926.2,
+                },
+                {
+                    angle: 0,
+                    left: 1903.7,
+                    top: 940.8,
+                },
+                {
+                    angle: 0,
+                    left: 1903.7,
+                    top: 953.6,
+                },
+                {
+                    angle: 0,
+                    left: 1901.9,
+                    top: 1400.3,
+                }
             ]
         },
         tank: {
             a: [
+                {
+                    type: 'tank',
+                    modifier: 'light',
+                    angle: 35,
+                    left: 72.8,
+                    top: 580.6,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'med',
+                    angle: 150,
+                    left: 54.5,
+                    top: 953,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'recon',
+                    angle: 113.5,
+                    left: 24.4,
+                    top: 1249.8,
+                }
             ],
             b: [
+                {
+                    type: 'tank',
+                    modifier: 'light',
+                    angle: -135.6,
+                    left: 1881,
+                    top: 515.3,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'med',
+                    angle: -90,
+                    left: 1876.8,
+                    top: 874.2,
+                },
+                {
+                    type: 'tank',
+                    modifier: 'recon',
+                    angle: -110,
+                    left: 1897.6,
+                    top: 1335.8,
+                }
             ]
         },
         truck: {
             a: [
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: 90,
+                    left: 69.4,
+                    top: 572.1,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: 25,
+                    left: 62.5,
+                    top: 969.8,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'supply',
+                    angle: 25,
+                    left: 73.5,
+                    top: 975,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: -164,
+                    left: 71.1,
+                    top: 1253.1,
+                }
             ],
             b: [
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: -137.8,
+                    left: 1876.2,
+                    top: 534.7,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'supply',
+                    angle: -90,
+                    left: 1876.8,
+                    top: 885.2,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: -90,
+                    left: 1876.8,
+                    top: 895,
+                },
+                {
+                    type: 'truck',
+                    modifier: 'transport',
+                    angle: -105,
+                    left: 1899.2,
+                    top: 1344.1,
+                }
             ]
         },
         command_spawn: {
             a: [
+                {
+                    type: 'command_spawn',
+                    angle: 90,
+                    left: 87.6,
+                    top: 563.1,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: 35,
+                    left: 84,
+                    top: 974.9,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: 168,
+                    left: 58.2,
+                    top: 1249.5,
+                }
             ],
             b: [
+                {
+                    type: 'command_spawn',
+                    angle: -90,
+                    left: 1869.8,
+                    top: 560.2,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: -100,
+                    left: 1890.9,
+                    top: 877.1,
+                },
+                {
+                    type: 'command_spawn',
+                    angle: -35,
+                    left: 1889,
+                    top: 1365.7,
+                }
             ]
         },
         repair_stations: {
             a: [
+                {
+                    type: 'repair-station',
+                    left: 103.1,
+                    top: 554.3,
+                },
+                {
+                    type: 'repair-station',
+                    left: 55.7,
+                    top: 973.8,
+                },
+                {
+                    type: 'repair-station',
+                    left: 46,
+                    top: 1245.6,
+                }
             ],
             b: [
+                {
+                    type: 'repair-station',
+                    left: 1863.4,
+                    top: 509.3,
+                },
+                {
+                    type: 'repair-station',
+                    left: 1888.5,
+                    top: 898.5,
+                },
+                {
+                    type: 'repair-station',
+                    left: 1866.1,
+                    top: 1338.6,
+                }
             ]
         }
     },
